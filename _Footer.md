@@ -1,1 +1,1 @@
-Intercepts file uploads when uploading files.File upload intercepts, intercepts the file upload suffix, determines the file type according to the file header, intercepts according to the file MIME type, opens the file upload verification, verifies the file hash value, out of the box(文件上传拦截，对文件上传进行安全性校验，拦截文件上传后缀，根据文件头前几位二进制判断文件类型，根据文件MIME类型拦截，开启文件上传校验，校验文件哈希值，只需一个注解即可完成！开箱即用)
+**_`Power by huangliusong!`_**
